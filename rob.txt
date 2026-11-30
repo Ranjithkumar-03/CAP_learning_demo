@@ -1,2 +1,4 @@
 this is a sample added by test user(bot)
+new change - conflict 
+yes 
 conflicting change
